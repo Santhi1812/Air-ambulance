@@ -1,0 +1,17 @@
+body { margin: 0; font-family: system-ui, sans-serif; color: #14283a; }
+main { display: flex; height: 100vh; }
+aside { width: 300px; padding: 16px; overflow-y: auto; background: #eef3f6; }
+h1 { font-size: 1.3rem; } h2 { font-size: 1rem; margin-top: 24px; }
+label { display: block; margin: 10px 0; }
+select, input, button { display: block; width: 100%; margin-top: 4px; padding: 8px; box-sizing: border-box; }
+button { margin-top: 10px; cursor: pointer; }
+.primary { background: #00796b; color: #fff; border: 0; }
+.primary:disabled { opacity: .5; }
+.map { flex: 1; }
+@media (max-width: 700px) { main { flex-direction: column; height: auto; } aside { width: auto; } .map { height: 70vh; flex: none; } }
+
+h3 { font-size: 1rem; margin: 22px 0 8px; }
+.hint { font-size: .82rem; line-height: 1.4; color: #526575; }
+.flight-input { padding: 10px; margin: 12px 0; border: 1px solid #c8d4dc; border-radius: 8px; background: #fff; }
+.flight-heading { display: flex; align-items: center; justify-content: space-between; }
+.flight-heading .remove { width: auto; margin: 0; padding: 4px 8px; color: #a32121; }

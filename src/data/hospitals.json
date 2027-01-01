@@ -1,0 +1,462 @@
+[
+  {
+    "id": "DEL-001",
+    "name": "Indraprastha Apollo Hospitals",
+    "city": "Delhi",
+    "state": "Delhi",
+    "airport": "Indira Gandhi International Airport",
+    "latitude": 28.5405,
+    "longitude": 77.2837
+  },
+  {
+    "id": "DEL-002",
+    "name": "Aakash Healthcare Super Speciality Hospital",
+    "city": "Delhi",
+    "state": "Delhi",
+    "airport": "Indira Gandhi International Airport",
+    "latitude": 28.5928,
+    "longitude": 77.0636
+  },
+  {
+    "id": "DEL-003",
+    "name": "Max Super Speciality Hospital, Saket",
+    "city": "Delhi",
+    "state": "Delhi",
+    "airport": "Indira Gandhi International Airport",
+    "latitude": 28.5287,
+    "longitude": 77.2121
+  },
+
+  {
+    "id": "MUM-001",
+    "name": "Kokilaben Dhirubhai Ambani Hospital",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "airport": "Chhatrapati Shivaji Maharaj International Airport",
+    "latitude": 19.1311,
+    "longitude": 72.8251
+  },
+  {
+    "id": "MUM-002",
+    "name": "Sir H. N. Reliance Foundation Hospital",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "airport": "Chhatrapati Shivaji Maharaj International Airport",
+    "latitude": 18.9626,
+    "longitude": 72.8148
+  },
+  {
+    "id": "MUM-003",
+    "name": "Nanavati Max Super Speciality Hospital",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "airport": "Chhatrapati Shivaji Maharaj International Airport",
+    "latitude": 19.0967,
+    "longitude": 72.8420
+  },
+
+  {
+    "id": "HYD-001",
+    "name": "Apollo Health City, Jubilee Hills",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "airport": "Rajiv Gandhi International Airport",
+    "latitude": 17.4169,
+    "longitude": 78.4071
+  },
+  {
+    "id": "HYD-002",
+    "name": "AIG Hospitals",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "airport": "Rajiv Gandhi International Airport",
+    "latitude": 17.4432,
+    "longitude": 78.3662
+  },
+  {
+    "id": "HYD-003",
+    "name": "Yashoda Hospitals, Somajiguda",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "airport": "Rajiv Gandhi International Airport",
+    "latitude": 17.4165,
+    "longitude": 78.4598
+  },
+  {
+    "id": "HYD-004",
+    "name": "CARE Hospitals, Banjara Hills",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "airport": "Rajiv Gandhi International Airport",
+    "latitude": 17.4156,
+    "longitude": 78.4486
+  },
+
+  {
+    "id": "BLR-001",
+    "name": "Aster CMI Hospital",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "airport": "Kempegowda International Airport",
+    "latitude": 13.0545,
+    "longitude": 77.5919
+  },
+  {
+    "id": "BLR-002",
+    "name": "Manipal Hospital, Old Airport Road",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "airport": "Kempegowda International Airport",
+    "latitude": 12.9583,
+    "longitude": 77.6487
+  },
+  {
+    "id": "BLR-003",
+    "name": "Apollo Hospitals, Bannerghatta Road",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "airport": "Kempegowda International Airport",
+    "latitude": 12.8970,
+    "longitude": 77.5984
+  },
+  {
+    "id": "BLR-004",
+    "name": "Narayana Health City",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "airport": "Kempegowda International Airport",
+    "latitude": 12.8347,
+    "longitude": 77.6802
+  },
+
+  {
+    "id": "CHE-001",
+    "name": "Apollo Hospitals, Greams Road",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "airport": "Chennai International Airport",
+    "latitude": 13.0634,
+    "longitude": 80.2519
+  },
+  {
+    "id": "CHE-002",
+    "name": "MIOT International",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "airport": "Chennai International Airport",
+    "latitude": 13.0188,
+    "longitude": 80.2010
+  },
+  {
+    "id": "CHE-003",
+    "name": "SIMS Hospital",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "airport": "Chennai International Airport",
+    "latitude": 13.0562,
+    "longitude": 80.2478
+  },
+  {
+    "id": "CHE-004",
+    "name": "MGM Healthcare",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "airport": "Chennai International Airport",
+    "latitude": 13.0706,
+    "longitude": 80.2244
+  },
+
+  {
+    "id": "KOL-001",
+    "name": "Apollo Multispeciality Hospitals",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "airport": "Netaji Subhas Chandra Bose International Airport",
+    "latitude": 22.5744,
+    "longitude": 88.4002
+  },
+  {
+    "id": "KOL-002",
+    "name": "Fortis Hospital, Anandapur",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "airport": "Netaji Subhas Chandra Bose International Airport",
+    "latitude": 22.5146,
+    "longitude": 88.4009
+  },
+  {
+    "id": "KOL-003",
+    "name": "AMRI Hospitals, Dhakuria",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "airport": "Netaji Subhas Chandra Bose International Airport",
+    "latitude": 22.5075,
+    "longitude": 88.3670
+  },
+
+  {
+    "id": "PUN-001",
+    "name": "Ruby Hall Clinic",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "airport": "Pune International Airport",
+    "latitude": 18.5335,
+    "longitude": 73.8772
+  },
+  {
+    "id": "PUN-002",
+    "name": "Jehangir Hospital",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "airport": "Pune International Airport",
+    "latitude": 18.5298,
+    "longitude": 73.8744
+  },
+
+  {
+    "id": "AMD-001",
+    "name": "Marengo CIMS Hospital",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "airport": "Sardar Vallabhbhai Patel International Airport",
+    "latitude": 23.0597,
+    "longitude": 72.5315
+  },
+  {
+    "id": "AMD-002",
+    "name": "Zydus Hospital",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "airport": "Sardar Vallabhbhai Patel International Airport",
+    "latitude": 23.0407,
+    "longitude": 72.5086
+  },
+
+  {
+    "id": "COK-001",
+    "name": "Aster Medcity",
+    "city": "Kochi",
+    "state": "Kerala",
+    "airport": "Cochin International Airport",
+    "latitude": 10.0435,
+    "longitude": 76.2775
+  },
+  {
+    "id": "COK-002",
+    "name": "Amrita Hospital, Kochi",
+    "city": "Kochi",
+    "state": "Kerala",
+    "airport": "Cochin International Airport",
+    "latitude": 10.0272,
+    "longitude": 76.3058
+  },
+
+  {
+    "id": "JAI-001",
+    "name": "Narayana Multispeciality Hospital",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "airport": "Jaipur International Airport",
+    "latitude": 26.7951,
+    "longitude": 75.8247
+  },
+  {
+    "id": "JAI-002",
+    "name": "Eternal Hospital",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "airport": "Jaipur International Airport",
+    "latitude": 26.8477,
+    "longitude": 75.8142
+  },
+
+  {
+    "id": "LKO-001",
+    "name": "Medanta Hospital, Lucknow",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "airport": "Chaudhary Charan Singh International Airport",
+    "latitude": 26.8320,
+    "longitude": 81.0004
+  },
+  {
+    "id": "LKO-002",
+    "name": "ApolloMed Hospital",
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "airport": "Chaudhary Charan Singh International Airport",
+    "latitude": 26.8606,
+    "longitude": 80.9875
+  },
+
+  {
+    "id": "BBS-001",
+    "name": "Apollo Hospitals, Bhubaneswar",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "airport": "Biju Patnaik International Airport",
+    "latitude": 20.2930,
+    "longitude": 85.8270
+  },
+  {
+    "id": "BBS-002",
+    "name": "SUM Ultimate Medicare",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "airport": "Biju Patnaik International Airport",
+    "latitude": 20.2848,
+    "longitude": 85.7750
+  },
+
+  {
+    "id": "CHD-001",
+    "name": "Fortis Hospital, Mohali",
+    "city": "Chandigarh",
+    "state": "Punjab",
+    "airport": "Chandigarh International Airport",
+    "latitude": 30.7046,
+    "longitude": 76.7179
+  },
+  {
+    "id": "CHD-002",
+    "name": "Max Super Speciality Hospital, Mohali",
+    "city": "Chandigarh",
+    "state": "Punjab",
+    "airport": "Chandigarh International Airport",
+    "latitude": 30.7049,
+    "longitude": 76.7186
+  },
+
+  {
+    "id": "GUW-001",
+    "name": "GNRC Hospitals, Dispur",
+    "city": "Guwahati",
+    "state": "Assam",
+    "airport": "Lokpriya Gopinath Bordoloi International Airport",
+    "latitude": 26.1433,
+    "longitude": 91.7850
+  },
+  {
+    "id": "GUW-002",
+    "name": "Apollo Excelcare Hospital",
+    "city": "Guwahati",
+    "state": "Assam",
+    "airport": "Lokpriya Gopinath Bordoloi International Airport",
+    "latitude": 26.1058,
+    "longitude": 91.7589
+  },
+
+  {
+    "id": "NAG-001",
+    "name": "Wockhardt Hospitals, Nagpur",
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "airport": "Dr. Babasaheb Ambedkar International Airport",
+    "latitude": 21.1220,
+    "longitude": 79.0558
+  },
+  {
+    "id": "NAG-002",
+    "name": "Kingsway Hospitals",
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "airport": "Dr. Babasaheb Ambedkar International Airport",
+    "latitude": 21.1536,
+    "longitude": 79.0874
+  },
+
+  {
+    "id": "IDR-001",
+    "name": "Bombay Hospital, Indore",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "airport": "Devi Ahilya Bai Holkar Airport",
+    "latitude": 22.6904,
+    "longitude": 75.8661
+  },
+  {
+    "id": "IDR-002",
+    "name": "Sri Aurobindo Institute of Medical Sciences",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "airport": "Devi Ahilya Bai Holkar Airport",
+    "latitude": 22.8094,
+    "longitude": 75.8140
+  },
+
+  {
+    "id": "COI-001",
+    "name": "Kovai Medical Center and Hospital",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "airport": "Coimbatore International Airport",
+    "latitude": 11.0488,
+    "longitude": 77.0070
+  },
+  {
+    "id": "COI-002",
+    "name": "PSG Hospitals",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "airport": "Coimbatore International Airport",
+    "latitude": 11.0218,
+    "longitude": 76.9975
+  },
+
+  {
+    "id": "TRV-001",
+    "name": "KIMSHEALTH",
+    "city": "Thiruvananthapuram",
+    "state": "Kerala",
+    "airport": "Trivandrum International Airport",
+    "latitude": 8.5062,
+    "longitude": 76.9582
+  },
+  {
+    "id": "TRV-002",
+    "name": "Ananthapuri Hospitals",
+    "city": "Thiruvananthapuram",
+    "state": "Kerala",
+    "airport": "Trivandrum International Airport",
+    "latitude": 8.4856,
+    "longitude": 76.9821
+  },
+
+  {
+    "id": "VIJ-001",
+    "name": "Manipal Hospital, Vijayawada",
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "airport": "Vijayawada International Airport",
+    "latitude": 16.4993,
+    "longitude": 80.6441
+  },
+  {
+    "id": "VIJ-002",
+    "name": "KIMS Hospitals, Vijayawada",
+    "city": "Vijayawada",
+    "state": "Andhra Pradesh",
+    "airport": "Vijayawada International Airport",
+    "latitude": 16.5062,
+    "longitude": 80.6380
+  },
+
+  {
+    "id": "VTZ-001",
+    "name": "Apollo Hospitals, Visakhapatnam",
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "airport": "Visakhapatnam International Airport",
+    "latitude": 17.7190,
+    "longitude": 83.3060
+  },
+  {
+    "id": "VTZ-002",
+    "name": "CARE Hospitals, Visakhapatnam",
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "airport": "Visakhapatnam International Airport",
+    "latitude": 17.7330,
+    "longitude": 83.3160
+  }
+]

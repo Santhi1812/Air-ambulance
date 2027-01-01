@@ -1,0 +1,442 @@
+{
+  "datasetName": "India_Airspace_Constraints_AAI_Prototype",
+  "source": "AAI AIP India ENR 5.1",
+  "sourceEdition": "12-Jun-2025",
+  "purpose": "Academic simulation only",
+  "coordinateOrder": "[longitude, latitude]",
+  "routePolicy": {
+    "PROHIBITED": "avoid",
+    "RESTRICTED": "avoid",
+    "DANGER": "avoid_when_active"
+  },
+  "zones": [
+    {
+      "id": "VAP-002",
+      "name": "Malabar Hills / Tower of Silence",
+      "type": "PROHIBITED",
+      "geometry": "circle",
+      "center": [72.799444, 18.950833],
+      "radiusKm": 1.852
+    },
+    {
+      "id": "VIP-089",
+      "name": "Rashtrapati Bhawan",
+      "type": "PROHIBITED",
+      "geometry": "circle",
+      "center": [77.199444, 28.614444],
+      "radiusKm": 5.000
+    },
+    {
+      "id": "VIP-090",
+      "name": "Mathura Refinery",
+      "type": "PROHIBITED",
+      "geometry": "circle",
+      "center": [77.698611, 27.383611],
+      "radiusKm": 10.000
+    },
+    {
+      "id": "VIP-092",
+      "name": "Narora",
+      "type": "PROHIBITED",
+      "geometry": "circle",
+      "center": [78.400000, 28.116667],
+      "radiusKm": 1.852
+    },
+    {
+      "id": "VOP-193",
+      "name": "Kalpakkam",
+      "type": "PROHIBITED",
+      "geometry": "circle",
+      "center": [80.175833, 12.565278],
+      "radiusKm": 10.000
+    },
+    {
+      "id": "VOP-194",
+      "name": "Manuguru",
+      "type": "PROHIBITED",
+      "geometry": "circle",
+      "center": [80.866667, 17.866667],
+      "radiusKm": 1.852
+    },
+    {
+      "id": "VOP-195",
+      "name": "Mysuru",
+      "type": "PROHIBITED",
+      "geometry": "circle",
+      "center": [76.630556, 12.500000],
+      "radiusKm": 1.852
+    },
+    {
+      "id": "VOP-196",
+      "name": "Kaiga",
+      "type": "PROHIBITED",
+      "geometry": "circle",
+      "center": [74.755556, 14.850000],
+      "radiusKm": 1.852
+    },
+    {
+      "id": "VOP-197",
+      "name": "Kudankulam",
+      "type": "PROHIBITED",
+      "geometry": "circle",
+      "center": [77.708333, 8.166667],
+      "radiusKm": 1.852
+    },
+    {
+      "id": "VOD-030",
+      "name": "Bagad Asmara",
+      "type": "DANGER",
+      "geometry": "polygon",
+      "coordinates": [
+        [
+          [74.415833, 15.784444],
+          [74.499167, 15.784444],
+          [74.499167, 15.867778],
+          [74.415833, 15.867778],
+          [74.415833, 15.784444]
+        ]
+      ]
+    },
+    {
+      "id": "VOD-073",
+      "name": "Vishakhapatnam",
+      "type": "DANGER",
+      "geometry": "polygon",
+      "coordinates": [
+        [
+          [83.298056, 17.701111],
+          [83.531389, 17.784444],
+          [83.498056, 17.566667],
+          [83.298056, 17.466667],
+          [83.298056, 17.701111]
+        ]
+      ]
+    },
+    {
+      "id": "VOD-171",
+      "name": "Chirala",
+      "type": "DANGER",
+      "geometry": "polygon",
+      "coordinates": [
+        [
+          [80.000000, 15.000000],
+          [80.250000, 15.000000],
+          [80.250000, 15.250000],
+          [80.000000, 15.250000],
+          [80.000000, 15.000000]
+        ]
+      ]
+    },
+    {
+      "id": "VOD-188",
+      "name": "Chengalpattu",
+      "type": "DANGER",
+      "geometry": "polygon",
+      "coordinates": [
+        [
+          [79.998611, 12.668056],
+          [80.081944, 12.668056],
+          [80.081944, 12.751389],
+          [79.998611, 12.751389],
+          [79.998611, 12.668056]
+        ]
+      ]
+    },
+    {
+      "id": "VER-146A",
+      "name": "Prayagraj A",
+      "type": "RESTRICTED",
+      "geometry": "circle",
+      "center": [81.731389, 25.433611],
+      "radiusKm": 46.300
+    },
+    {
+      "id": "VER-146B",
+      "name": "Prayagraj B",
+      "type": "RESTRICTED",
+      "geometry": "circle",
+      "center": [81.731389, 25.433611],
+      "radiusKm": 46.300
+    },
+    {
+      "id": "VER-157",
+      "name": "Kanpur-Chakeri",
+      "type": "RESTRICTED",
+      "geometry": "circle",
+      "center": [80.350000, 26.400000],
+      "radiusKm": 5.000
+    },
+    {
+      "id": "VIR-141A",
+      "name": "Adampur-I",
+      "type": "RESTRICTED",
+      "geometry": "circle",
+      "center": [75.767000, 31.433000],
+      "radiusKm": 10.000
+    },
+    {
+      "id": "VOR-184",
+      "name": "Vishakhapatnam Explosive Area",
+      "type": "RESTRICTED",
+      "geometry": "circle",
+      "center": [83.300000, 17.700000],
+      "radiusKm": 5.000
+    },
+    {
+      "id": "VOR-192",
+      "name": "Car Nicobar",
+      "type": "RESTRICTED",
+      "geometry": "circle",
+      "center": [92.766667, 9.150000],
+      "radiusKm": 10.000
+    },
+    {
+      "id": "VED-050",
+      "name": "Gopalpur",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [84.895000, 19.243333],
+      "radiusKm": 75.000
+    },
+    {
+      "id": "VED-052",
+      "name": "Balasore",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [86.933333, 21.500000],
+      "radiusKm": 75.000
+    },
+    {
+      "id": "VED-053",
+      "name": "Balasore",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [86.933333, 21.500000],
+      "radiusKm": 75.000
+    },
+    {
+      "id": "VED-054",
+      "name": "Baliong",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [91.250000, 26.150000],
+      "radiusKm": 50.000
+    },
+    {
+      "id": "VED-056",
+      "name": "Daranga",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [91.900000, 26.700000],
+      "radiusKm": 50.000
+    },
+    {
+      "id": "VED-057",
+      "name": "Deori Dumri",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [84.250000, 23.000000],
+      "radiusKm": 50.000
+    },
+    {
+      "id": "VED-060",
+      "name": "Horhap",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [85.000000, 23.250000],
+      "radiusKm": 50.000
+    },
+    {
+      "id": "VID-096",
+      "name": "Asan",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [77.650000, 30.350000],
+      "radiusKm": 25.000
+    },
+    {
+      "id": "VID-098",
+      "name": "Balwanta",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [75.500000, 29.900000],
+      "radiusKm": 25.000
+    },
+    {
+      "id": "VID-099",
+      "name": "Babina",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [78.750000, 25.200000],
+      "radiusKm": 25.000
+    },
+    {
+      "id": "VID-100",
+      "name": "Buchohe Mandi",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [74.950000, 30.200000],
+      "radiusKm": 25.000
+    },
+    {
+      "id": "VID-110A",
+      "name": "Hoshiarpur A",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [75.900000, 31.550000],
+      "radiusKm": 25.000
+    },
+    {
+      "id": "VID-110B",
+      "name": "Hoshiarpur B",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [75.900000, 31.550000],
+      "radiusKm": 25.000
+    },
+    {
+      "id": "VID-111",
+      "name": "Ismailpur",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [76.500000, 29.500000],
+      "radiusKm": 25.000
+    },
+    {
+      "id": "VID-114",
+      "name": "Kharindwa",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [75.500000, 30.500000],
+      "radiusKm": 25.000
+    },
+    {
+      "id": "VID-116",
+      "name": "Mahajan",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [74.700000, 30.900000],
+      "radiusKm": 25.000
+    },
+    {
+      "id": "VID-120",
+      "name": "Nal",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [73.800000, 28.000000],
+      "radiusKm": 25.000
+    },
+    {
+      "id": "VID-121",
+      "name": "Nandini",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [75.000000, 27.500000],
+      "radiusKm": 25.000
+    },
+    {
+      "id": "VID-123",
+      "name": "Pokharan",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [71.900000, 27.900000],
+      "radiusKm": 25.000
+    },
+    {
+      "id": "VID-127",
+      "name": "Rajauri",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [74.300000, 33.400000],
+      "radiusKm": 25.000
+    },
+    {
+      "id": "VID-132",
+      "name": "Sumdo",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [78.500000, 32.800000],
+      "radiusKm": 25.000
+    },
+    {
+      "id": "VID-133",
+      "name": "Tanda",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [76.300000, 31.700000],
+      "radiusKm": 25.000
+    },
+    {
+      "id": "VID-135",
+      "name": "Thalkhedar",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [79.500000, 29.700000],
+      "radiusKm": 25.000
+    },
+    {
+      "id": "VAD-010",
+      "name": "Bhuj",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [69.666667, 23.250000],
+      "radiusKm": 25.000
+    },
+    {
+      "id": "VAD-011",
+      "name": "Mumbai Missile Area A",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [72.850000, 19.000000],
+      "radiusKm": 10.000
+    },
+    {
+      "id": "VAD-012",
+      "name": "Mumbai Missile Area B",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [72.900000, 19.050000],
+      "radiusKm": 10.000
+    },
+    {
+      "id": "VAD-013",
+      "name": "Mumbai",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [72.850000, 19.050000],
+      "radiusKm": 10.000
+    },
+    {
+      "id": "VAP-003",
+      "name": "Tarapur",
+      "type": "PROHIBITED",
+      "geometry": "circle",
+      "center": [72.683333, 19.816667],
+      "radiusKm": 1.852
+    },
+    {
+      "id": "VAP-004",
+      "name": "Chittorgarh",
+      "type": "PROHIBITED",
+      "geometry": "circle",
+      "center": [74.633333, 24.883333],
+      "radiusKm": 1.852
+    },
+    {
+      "id": "VAP-005",
+      "name": "Kakrapar",
+      "type": "PROHIBITED",
+      "geometry": "circle",
+      "center": [73.366667, 21.233333],
+      "radiusKm": 1.852
+    },
+    {
+      "id": "VID-096",
+      "name": "Asan",
+      "type": "DANGER",
+      "geometry": "circle",
+      "center": [77.650000, 30.350000],
+      "radiusKm": 25.000
+    }
+  ]
+}
